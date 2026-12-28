@@ -1,0 +1,309 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    font-family: "Poppins",'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #0D1117;
+    color: #F0F6FC;
+
+}
+
+header{
+    top: 0;
+    position: sticky;
+
+    background-color: rgba(22, 27, 34, 0.5);
+    min-height: 80px;
+
+    padding: 0 2rem;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+nav a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100px;
+    height: 40px;
+
+    border-radius: 5px;
+
+    color: white;
+    transition: background-color .2s ease-in-out, color .2s ease-in-out;
+}
+
+nav a:hover{
+    background-color: #F0F6FC;
+    color: #161B22;
+}
+
+
+main h2{
+    font-size: 34px;
+    width: 300px;
+    margin: 2% auto;
+}
+
+.subtitle{
+    font-size: 20px;
+    width: 400px;
+    margin: 0 auto;
+}
+
+.team{
+    display: flex;
+    flex-wrap: wrap;
+    height: 600px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card{
+    margin-top: 4%;
+    position: relative;
+    text-align: center;
+    height: 600px;
+    width: 500px;
+    border-radius: 15px;
+    transition: transform .3s ease;
+
+}
+.card:hover{
+    transform: scale(1.05);
+}
+
+.card footer{
+    margin: auto;
+}
+
+.cover{
+    position: absolute;
+    width: 100%;
+    height: 150px;
+    border-radius: 15px;
+}
+
+.one{
+    border: 1px solid #58A6FF;
+}
+
+.one:hover{
+    box-shadow: 0 0 20px 2px #58A6FF;
+}
+
+.two{
+    border: 1px solid #7928CA;
+}
+
+.two:hover{
+    box-shadow: 0 0 20px 2px #7928CA;
+}
+
+.three{
+    border: 1px solid #FF4D4D;
+}
+
+.three:hover{
+    box-shadow: 0 0 20px 2px #FF4D4D;
+}
+
+
+.first{
+    background-color: #58A6FF;
+}
+
+.second{
+    background-color: #7928CA;
+}
+
+.third{
+    background-color: #FF4D4D;
+}
+
+.avatar{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100px;
+    height: 100px;
+
+    border: 2px solid #00DFD8;
+    border-radius: 50%;
+
+    font-size: 28px;
+    font-weight: bold;
+    left: 50%;
+    top: 100px;
+
+    margin-bottom: 80px;
+    transform: translate(-50%);
+}
+
+.A{
+    background-color: #00DFD8;
+    border: 4px solid gray;
+}
+
+.B{
+    background-color: #FF0080;
+    border: 4px solid gray;
+}
+
+.C{	
+    background-color: #F9CB28;
+    border: 4px solid gray;
+
+}
+
+button{
+
+    border: none;
+    margin: 30px;
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+
+    font-family: "Popins",sans-serif;
+    transition: transform .2s ease-in-out, box-shadow .2s ease-in-out;
+}
+
+.card:hover button{
+    transform: scale(1.05);
+}
+
+.card:hover .Satyam{
+    box-shadow: 0 0 20px 2px #00DFD8;
+}
+
+.card:hover .Anurag{
+    box-shadow: 0 0 20px 2px #FF0080;
+}
+
+.card:hover .Ishan{
+    box-shadow: 0 0 20px 2px #F9CB28;
+}
+
+.Ishan{
+    background-color: #F9CB28;
+    color: white;
+
+    font-size: 16px;
+}
+
+.Anurag{
+    background-color: #FF0080;
+    color: white;
+
+    font-size: 16px;
+}
+
+.Satyam{
+    background-color: #00DFD8;
+    color: white;
+
+    font-size: 16px;
+}
+
+.skills{
+    padding-top: 1rem;
+    gap: 20px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 20px;
+
+    height: 40px;
+    width: 120px;
+    transition: transform .2s ease-in-out;
+}
+.card:hover span{
+    transform: scale(1.05);
+}
+
+.satyam-k{
+    background-color: rgba(88, 166, 255, .8);
+    border-radius: 5px;
+    box-shadow: 0 0 10px 2px rgb(88, 166, 255);
+}
+
+.anurag-k{
+    background-color: rgba(121, 40, 202, .8);
+    border-radius: 5px;
+    box-shadow: 0 0 10px 2px rgb(121, 40, 202);
+}
+.ishan-k{
+    background-color: rgba(255, 77, 77, .8);
+    border-radius: 5px;
+    box-shadow: 0 0 10px 2px rgb(255, 77, 77);
+    
+}
+
+.help{
+    margin-top: 20px;
+    position: fixed;
+    left: 90vw;
+    top: 90vh;
+    font-size: large;
+    font-weight: bold;
+    background-color: #1F6FEB;
+    color: white;
+    transition: transform .2s ease, box-shadow .2s ease;
+
+}
+.help:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 20px 2px #1F6FEB;
+}
+
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 200px;
+}
+
+.Github{
+    text-decoration: none;
+    color: #FF0080;
+}
+
+@media(max-width: 1500px){
+    footer{
+        margin-top: 800px;
+    }
+
+    .help{
+        left: 85%;
+    }
+}
+
+@media(max-width: 1000px){
+    footer{
+        margin-top: 1400px;
+    }
+    .help{
+        left: 80%;
+    }
+}
